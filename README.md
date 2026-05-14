@@ -99,31 +99,13 @@ This solution implements this pattern — a Streamlit app authenticates via SPN 
 
 ---
 
-## 📸 UI Screenshots
+## 📸 Screenshots
 
-### SPN Authentication — Connect Page
-The app presents a clean connection page when using Service Principal mode. No interactive sign-in required.
+### SPN Connect Page
+![SPN Connect Page](docs/images/ui-spn-connect.png)
 
-<!-- Replace with actual screenshots -->
-> **Note:** To capture screenshots, run the app and visit `http://localhost:8501`.
->
-> **SPN Mode:**
-> - Sidebar shows "🔐 Service Principal (SPN)" selected
-> - Main area shows "Connect with Service Principal" card
-> - After connecting: sidebar shows "Connected via SPN" pill with agent info
->
-> **Entra User Mode:**
-> - Sidebar shows "👤 Entra User (Device Code)" selected
-> - Main area shows "Sign in with Microsoft" card
-> - Device code card appears with verification URL and code
-> - After sign-in: sidebar shows user name, email, and "Connected" pill
-
-### Chat Interface
-After authentication, the app shows a rich chat interface with:
-- Welcome box with bot avatar
-- Feature chips showing active capabilities
-- Suggestion grid with 4 sample queries
-- Multi-turn chat with user/bot avatars
+### SPN Connected — Chat Interface
+![SPN Connected Chat](docs/images/ui-spn-connected-chat.png)
 
 ---
 
@@ -373,6 +355,10 @@ az ad sp credential reset --id "<client-id>" --output json
 - 🔐 **[azure-foundry-fabric-chatbot](https://github.com/nikunj11itdhm/azure-foundry-fabric-chatbot)** — Streamlit chatbot with **Entra User (Device Code)** authentication only
 
 ---
+
+## 👨‍💻 Author
+
+- **[nikunj11itdhm](https://github.com/nikunj11itdhm)**
 
 ## 🤝 Contributing
 
